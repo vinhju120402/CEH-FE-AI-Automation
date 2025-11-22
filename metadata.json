@@ -1,0 +1,5 @@
+{
+  "name": "VTOS Pro - AI Automation",
+  "description": "A specialized dashboard interface for AI Automation modules within the VTOS Pro system, featuring OCR, Predictive Planning, and Automated Equipment controls.",
+  "requestFramePermissions": []
+}
